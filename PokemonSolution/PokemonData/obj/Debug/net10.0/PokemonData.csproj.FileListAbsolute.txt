@@ -1,0 +1,14 @@
+/Applications/MAMP/htdocs/pokec/PokemonSolution/PokemonData/bin/Debug/net10.0/PokemonData.deps.json
+/Applications/MAMP/htdocs/pokec/PokemonSolution/PokemonData/bin/Debug/net10.0/PokemonData.runtimeconfig.json
+/Applications/MAMP/htdocs/pokec/PokemonSolution/PokemonData/bin/Debug/net10.0/PokemonData.dll
+/Applications/MAMP/htdocs/pokec/PokemonSolution/PokemonData/bin/Debug/net10.0/PokemonData.pdb
+/Applications/MAMP/htdocs/pokec/PokemonSolution/PokemonData/obj/Debug/net10.0/PokemonData.csproj.AssemblyReference.cache
+/Applications/MAMP/htdocs/pokec/PokemonSolution/PokemonData/obj/Debug/net10.0/PokemonData.GeneratedMSBuildEditorConfig.editorconfig
+/Applications/MAMP/htdocs/pokec/PokemonSolution/PokemonData/obj/Debug/net10.0/PokemonData.AssemblyInfoInputs.cache
+/Applications/MAMP/htdocs/pokec/PokemonSolution/PokemonData/obj/Debug/net10.0/PokemonData.AssemblyInfo.cs
+/Applications/MAMP/htdocs/pokec/PokemonSolution/PokemonData/obj/Debug/net10.0/PokemonData.csproj.CoreCompileInputs.cache
+/Applications/MAMP/htdocs/pokec/PokemonSolution/PokemonData/obj/Debug/net10.0/PokemonData.dll
+/Applications/MAMP/htdocs/pokec/PokemonSolution/PokemonData/obj/Debug/net10.0/refint/PokemonData.dll
+/Applications/MAMP/htdocs/pokec/PokemonSolution/PokemonData/obj/Debug/net10.0/PokemonData.pdb
+/Applications/MAMP/htdocs/pokec/PokemonSolution/PokemonData/obj/Debug/net10.0/PokemonData.genruntimeconfig.cache
+/Applications/MAMP/htdocs/pokec/PokemonSolution/PokemonData/obj/Debug/net10.0/ref/PokemonData.dll

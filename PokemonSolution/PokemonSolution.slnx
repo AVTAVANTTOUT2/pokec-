@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PokemonApi/PokemonApi.csproj" />
+  <Project Path="PokemonData/PokemonData.csproj" />
+</Solution>
