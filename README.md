@@ -57,3 +57,12 @@ dotnet ef migrations add NomMigration --project PokemonData --startup-project Po
 dotnet ef database update --project PokemonData --startup-project PokemonApi
 ```
 
+## Publication GitHub
+
+- Dépôt Git initialisé localement.
+- Commit initial créé, puis nettoyage des artefacts (`bin/`, `obj/`, fichiers SQLite temporaires) avec `.gitignore`.
+- Push réalisé vers un dépôt GitHub public.
+- Nom demandé : `pokec#`
+- Nom créé par GitHub : `pokec-` (le caractère `#` est interdit dans les noms de repository).
+- URL du dépôt : https://github.com/AVTAVANTTOUT2/pokec-
+
